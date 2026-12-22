@@ -6,7 +6,7 @@ This version still **cannot reliably recognize a pickleball serve**, and it stil
 
 Please treat every automatic cut, score, and highlight as experimental.
 
-The active code lives on the [`work-in-progress`](https://github.com/jackylmc/PickleballIQ/tree/work-in-progress) branch. `main` only points here so unfinished detection is not mistaken for a release.
+The active code lives on the [`work-in-progress`](https://github.com/jackylmc/PickleballIQ/tree/work-in-progress) branch. There is no finished `main` release.
 
 ## What this project is trying to do
 
