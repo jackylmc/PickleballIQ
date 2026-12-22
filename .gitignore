@@ -1,0 +1,57 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local databases and generated match data
+*.db
+*.sqlite
+*.sqlite3
+data/games/
+data/review_v2/
+data/_ends/
+data/_pbv_frames/
+data/*.npz
+data/*.npy
+data/*.json
+data/_*.py
+
+# Videos, frames, and model weights
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pt
+*.onnx
+*.npz
+*.npy
+
+# Local tooling
+.gradio/
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
